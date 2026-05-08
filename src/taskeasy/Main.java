@@ -10,6 +10,9 @@ package taskeasy;
  */
 public class Main {
     public static void main(String[] args) {
-        // TODO code application logic here
+        System.out.println("Bem-vindo ao sistema TaskEasy");
+        
+        System.out.println("1 - Cadastrar tarefa");
+        System.out.println("2 - Listar tarefas");
     }
 }
